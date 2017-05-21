@@ -1,0 +1,7 @@
+_How to start doing dependency injection with Jspare._
+### Motivation
+Well, if you are here it is because you want to understand a bit more how the Jspare Framework works. The Container, is the core of our framework and it is responsible for most of the framework engine. Okay, but let's start at the beginning. What is the framework for? Let's understand ...
+
+The main function of JSpare Framework is to provide a simple, intuitive and powerful container for your java applications. This is the essence and with it we gain some more characteristics. Our container is responsible for providing and managing the instance of components and resources used in our applications, when we deal with this issue we are talking about dependency injection, control inversion and the usage of some design patterns that are issues very important for the construction of one software. We cherish user-friendliness and increasingly make the framework simple to use on a day-to-day basis, remove the many configurations, apply conventions, and thus create a culture of thinking a little bit more when it comes to building software. Such as: Component reuse, clean code, and development complexity reduction.
+
+But let's talk about what matters, the Framework. Our application is based on the concept of standalone applications, in the end we will have a single artifact with all the necessary dependencies and libraries packaged in a fat-jar. I promise in the next topics to put a little more in practice to understand and have reference of how things work...
